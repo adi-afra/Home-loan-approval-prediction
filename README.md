@@ -1,4 +1,4 @@
-# Home-loan-approval-prediction
+# loan-approval-prediction
 
  This project focusses on training three different machine learning algorithms, Logistic Regression, Decision Tree, Random Forest to do a classification task regarding the approval of loans for customers and finding the best performing one. It will also focus on Feature Engineering by creating new features and assessing the effect of them on the performance of our models. This project will also include data exploration through visualizations, data cleaning, preprocessing techniques such as categorical encoding, model training, and individual evaluation of each model using the Loan-Approval-Prediction-Dataset found on Kaggle. The dataset can be found [**Here**]( https://www.kaggle.com/datasets/architsharma01/loan-approval-prediction-dataset).
  
@@ -84,10 +84,10 @@ The dataset contains information, including:
 bank-customer-churn-prediction/
 │
 ├── data/
-│   └── Bank Customer Churn.csv
+│   └── loan_approval_dataset.csv
 │
 ├── images/
-│   ├── age_distribution.png
+│   ├── Annual Income Distribution.png
 │   └── ...
 │
 ├── notebooks/
@@ -102,16 +102,15 @@ bank-customer-churn-prediction/
 
 ## Results
 
-The result was an acurracy of **99%** and other metrics such as precision and recall were almost as high as the accuracy for both classes. This suggests the model does a perfect job at predicting leaving (churn) of customrs.
+The result showed that tree based models had the best performance with a Decision Tree with an engendered set of features having the best performance based on weighted avarge f1-score of 100 percent. Moreover, the feature engendering improved the performance of all models with the highst positive impact on Decision Tree with 2.3 percent increase on its weighted avarge f1-score.
 
 ---
 
 ## Future Improvements
 
-- Perform feature engineering
-- Experiment with additional machine learning models
-- Hyperparameter tuning
-- Compare multiple classification algorithms
+- Implement ML Pipelines
+- cross validation
+- Hyper prammeter tunning
 
 ---
 
